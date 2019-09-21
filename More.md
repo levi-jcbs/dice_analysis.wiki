@@ -1,0 +1,1 @@
+I hope my script was useful. For bugs, ideas or extensions, or changes, write me like.
