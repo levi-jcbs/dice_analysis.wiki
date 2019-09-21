@@ -1,1 +1,1 @@
-Welcome to the dice_analysis wiki!
+Welcome to the Dice-Analysis wiki!
